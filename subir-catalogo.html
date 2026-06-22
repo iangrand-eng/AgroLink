@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroLink — Panel de Carga Operativa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <img src="logo.png.png" alt="AgroLink Logo" class="nav-logo" onclick="window.location.href='index.html'">
+        <div class="nav-links">
+            <span style="font-size: 12px; font-weight: 700; text-transform: uppercase;">🧑‍🌾 Panel Productor</span>
+            <a href="index.html" style="color: red;">Cerrar Sesión</a>
+        </div>
+    </nav>
+
+    <!-- Contenedor de Carga Estructurado -->
+    <div class="wrapper-auth-split animar-entrada" style="max-width: 1100px; margin: 40px auto; grid-template-columns: 1.1fr 0.9fr;">
+        
+        <!-- Formulario de carga de productos -->
+        <div class="contenedor-auth">
+            <h2>Alta de Lote de Cultivo</h2>
+            <p>Registre los datos técnicos de su producción para la visualización de compradores mayoristas.</p>
+
+            <div class="grupo-input">
+                <input type="text" placeholder="TIPO DE CROP / COMMODITY (Ej: Cacao Fino de Aroma)" required id="crop-tipo">
+            </div>
+
+            <div class="grupo-input">
+                <input type="text" placeholder="UBICACIÓN DEL LOTE (Ej: Los Ríos, Ecuador)" required id="crop-ubicacion">
+            </div>
+
+            <div class="grupo-input">
+                <input type="number" placeholder="VOLUMEN DISPONIBLE (En Toneladas Métricas)" required id="crop-volumen">
+            </div>
+
+            <div class="grupo-input">
+                <input type="number" placeholder="PRECIO BASE DE COTIZACIÓN (USD por Tonelada)" required id="crop-precio">
+            </div>
+
+            <button class="btn-premium" onclick="simularCargaProducto()">
+                Publicar Lote en la Red
+            </button>
+        </div>
+
+        <!-- Panel Informativo de Requisitos de Calidad -->
+        <div class="card-corporativa" style="box-shadow: none; border-left: 2px solid #000000;">
+            <h3>Estándares de Trazabilidad</h3>
+            <p>Todo producto listado en AgroLink pasa por un proceso automatizado de verificación visual y fiscal previa antes de ser expuesto a la mesa de negociación de los compradores corporativos.</p>
+            <ul style="margin-top: 15px; font-size: 13px; padding-left: 20px; line-height: 1.8;">
+                <li>Certificación de origen fitosanitario vigente.</li>
+                <li>Validación de datos de identificación del productor independiente.</li>
+                <li>Monitoreo de humedad y empaque estandarizado por lote.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <script>
+        function simularCargaProducto() {
+            const tipo = document.getElementById('crop-tipo').value;
+            if(tipo.trim() === "") {
+                alert("Por favor, ingrese al menos el tipo de cultivo.");
+                return;
+            }
+            alert("🟢 Éxito: El lote de " + tipo + " ha sido enviado a la cola de validación técnica de AgroLink.");
+            window.location.href = 'index.html'; // Te devuelve al inicio
+        }
+    </script>
+</body>
+</html>

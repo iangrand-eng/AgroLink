@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroLink — Crear Cuenta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ticker-noticias">
+        <div class="ticker-wrap">
+            <div class="ticker-item"><span>[BANANO]</span> Ecuador registra exportación promedio de 8M de cajas semanales</div>
+            <div class="ticker-item"><span>[CACAO]</span> Alta demanda en cotización de Cacao Fino de Aroma en Los Ríos</div>
+            <div class="ticker-item"><span>[PITAHAYA]</span> Productores de Palora reportan inicio de fase de floración masiva</div>
+            <div class="ticker-item"><span>[FLORES]</span> Fincas de la Sierra optimizan cadenas de empaque para distribución regular</div>
+            <div class="ticker-item"><span>[PALMA]</span> Ciclos de recolección activos de 7 a 14 días en Santo Domingo y Esmeraldas</div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <img src="logo.png.png" alt="AgroLink Logo" class="nav-logo" onclick="window.location.href='index.html'">
+        <div class="nav-links">
+            <a href="login.html">Iniciar sesión</a>
+        </div>
+    </nav>
+
+    <div class="wrapper-auth-split animar-entrada">
+        
+        <div class="auth-panel-imagen">
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&q=80&w=800" 
+                 alt="Infraestructura Comercial AgroLink">
+        </div>
+
+        <div class="contenedor-auth">
+            <h2>Crear Cuenta</h2>
+            <p>Únete a la red comercial agrícola de visualización directa</p>
+
+            <div class="grupo-input">
+                <input type="text" placeholder="NOMBRE COMPLETO" required>
+            </div>
+
+            <div class="grupo-input">
+                <input type="email" placeholder="CORREO ELECTRÓNICO" required>
+            </div>
+
+            <div class="grupo-input">
+                <input type="password" placeholder="ESTABLECER CONTRASEÑA" required>
+            </div>
+
+            <div class="grupo-input">
+                <select id="tipo-usuario" required style="width: 100%; padding: 15px; border: 2px solid #000; font-weight: 700; font-family: inherit; background: #fff; box-shadow: 4px 4px 0px #000; margin-bottom: 15px; text-transform: uppercase;">
+                    <option value="" disabled selected>SELECCIONA TU ROL OPERATIVO</option>
+                    <option value="productor">🧑‍🌾 SOY PRODUCTOR (Quiero vender)</option>
+                    <option value="comprador">💼 SOY COMPRADOR (Quiero adquirir)</option>
+                </select>
+            </div>
+
+            <button class="btn-premium" onclick="registrar()" style="margin-bottom: 25px;">
+                Dar de alta gratis
+            </button>
+
+            <p style="margin: 0; font-size: 13px; font-weight: 600;">
+                ¿Ya eres miembro? <a href="login.html" style="color:#000; text-decoration:underline;">Iniciar sesión</a>
+            </p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

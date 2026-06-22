@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroLink — Iniciar Sesión</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ticker de Noticias -->
+    <div class="ticker-noticias">
+        <div class="ticker-wrap">
+            <div class="ticker-item"><span>[BANANO]</span> Ecuador registra exportación promedio de 8M de cajas semanales</div>
+            <div class="ticker-item"><span>[CACAO]</span> Alta demanda en cotización de Cacao Fino de Aroma en Los Ríos</div>
+            <div class="ticker-item"><span>[PITAHAYA]</span> Productores de Palora reportan inicio de fase de floración masiva</div>
+            <div class="ticker-item"><span>[FLORES]</span> Fincas de la Sierra optimizan cadenas de empaque para distribución regular</div>
+            <div class="ticker-item"><span>[PALMA]</span> Ciclos de recolección activos de 7 a 14 días en Santo Domingo y Esmeraldas</div>
+        </div>
+    </div>
+
+    <!-- NAVBAR CORREGIDO: Sin enlace a Productos -->
+    <nav class="navbar">
+        <img src="logo.png.png" alt="AgroLink Logo" class="nav-logo" onclick="window.location.href='index.html'">
+        <div class="nav-links">
+            <a href="registro.html" style="font-weight:700; border-bottom: 2px solid #000;">Crear cuenta</a>
+        </div>
+    </nav>
+
+    <!-- Contenedor Split de Doble Impacto -->
+    <div class="wrapper-auth-split animar-entrada">
+        
+        <!-- Panel de Imagen Izquierdo -->
+        <div class="auth-panel-imagen">
+            <img src="https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&q=80&w=800" 
+                 alt="Logística Agrícola Corporativa">
+        </div>
+
+        <!-- Panel de Formulario Derecho -->
+        <div class="contenedor-auth">
+            <h2>Ingresar a AgroLink</h2>
+            <p>Escribe tus credenciales operativas para continuar</p>
+
+            <div class="grupo-input">
+                <input type="email" placeholder="CORREO ELECTRÓNICO" required>
+            </div>
+
+            <div class="grupo-input">
+                <input type="password" placeholder="CONTRASEÑA" required>
+            </div>
+
+            <button class="btn-premium" onclick="login()" style="margin-bottom: 25px;">
+                Autenticar cuenta
+            </button>
+
+            <p style="margin: 0; font-size: 13px; font-weight: 600;">
+                ¿No tienes una cuenta? <a href="registro.html" style="color:#000; text-decoration:underline;">Regístrate aquí</a>
+            </p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

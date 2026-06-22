@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroLink — Mercado Disponible</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- FILO SUPERIOR MARGINAL: Ticker de Noticias -->
+    <div class="ticker-noticias">
+        <div class="ticker-wrap">
+            <div class="ticker-item"><span>[BANANO]</span> Ecuador registra exportación promedio de 8M de cajas semanales</div>
+            <div class="ticker-item"><span>[CACAO]</span> Alta demanda en cotización de Cacao Fino de Aroma en Los Ríos</div>
+            <div class="ticker-item"><span>[PITAHAYA]</span> Productores de Palora reportan inicio de fase de floración masiva</div>
+            <div class="ticker-item"><span>[FLORES]</span> Fincas de la Sierra optimizan cadenas de empaque para distribución regular</div>
+            <div class="ticker-item"><span>[PALMA]</span> Ciclos de recolección activos de 7 a 14 días en Santo Domingo y Esmeraldas</div>
+        </div>
+    </div>
+
+    <!-- Barra de Navegación Premium -->
+    <nav class="navbar">
+        <img src="logo.png.png" alt="AgroLink Logo" class="nav-logo" onclick="window.location.href='index.html'">
+        <div class="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="login.html">Iniciar Sesión</a>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="seccion-productos animar-entrada">
+        <div style="border-left: 4px solid #000; padding-left: 20px; margin-bottom: 40px;">
+            <span class="badge-tech">Monitoreo de Oferta y Frecuencia Real</span>
+            <h2 style="font-size: 38px; font-weight: 900; letter-spacing: -1.5px; text-transform: uppercase; margin-top: 5px;">
+                Cosechas Disponibles
+            </h2>
+            <p style="color: var(--text-secundario); font-size: 15px; max-width: 650px; margin-top: 5px;">
+                Directorio de pequeños y medianos productores en Ecuador. Filtre y gestione compras según el tipo de flujo y disponibilidad de empaque.
+            </p>
+        </div>
+
+        <div class="grid-productos">
+
+            <!-- 1. GUINEO / BANANO (Anthonella Gonzalez) -->
+            <div class="card-producto">
+                <div>
+                    <div class="header-producto">
+                        <h3>🍌 Guineo / Banano</h3>
+                        <span class="badge-ubicacion">Bolívar</span>
+                    </div>
+
+                    <!-- GALERÍA DE BANANO INTEGRADA -->
+                    <div class="product-gallery" style="position: relative; width: 100%; height: 150px; background: #f6f8fa; border: 1px solid #ddd; margin: 10px 0; overflow: hidden; border-radius: 4px;">
+                        <img src="Banano 1.jpeg" alt="Lote Banano 1" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                        <img src="Banano 2.jpeg" alt="Lote Banano 2" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        <img src="Banano 3.jpeg" alt="Lote Banano 3" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        <img src="Banano.jpeg" alt="Muestra Banano" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        
+                        <button class="gallery-arrow prev" onclick="moveAgroGallery(this, -1)" style="position: absolute; top: 50%; left: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10094;</button>
+                        <button class="gallery-arrow next" onclick="moveAgroGallery(this, 1)" style="position: absolute; top: 50%; right: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10095;</button>
+                    </div>
+
+                    <div class="detalles-producto">
+                        <p>Agricultora: <span>Anthonella Gonzalez (8 ha)</span></p>
+                        <p>Frecuencia: <span>Cosecha Semanal Continua</span></p>
+                        <p>Estado del Lote: <span>Calibre medido (Corte Lun a Vie)</span></p>
+                        <p>Disponibilidad: <span>300 cajas listas</span></p>
+                    </div>
+                </div>
+                <a href="https://wa.me/593963130737" target="_blank" class="enlace-clean">
+                    <button class="btn-premium">Contactar Vendedor</button>
+                </a>
+            </div>
+
+            <!-- 2. CACAO (Andrea Alcivar) -->
+          <div class="card-producto">
+                <div>
+                    <div class="header-producto">
+                        <h3>🍫 Cacao Fino de Aroma</h3>
+                        <span class="badge-ubicacion">Los Ríos</span>
+                    </div>
+
+                    <!-- GALERÍA DE CACAO INTEGRADA -->
+                    <div class="product-gallery" style="position: relative; width: 100%; height: 150px; background: #f6f8fa; border: 1px solid #ddd; margin: 10px 0; overflow: hidden; border-radius: 4px;">
+                        <img src="cacao1.jpeg" alt="Cacao Lote 1" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                        <img src="cacao2.jpeg" alt="Cacao Lote 2" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        <img src="cacao3.jpeg" alt="Cacao Lote 3" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        <img src="cacao4.jpeg" alt="Cacao Lote 4" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        
+                        <button class="gallery-arrow prev" onclick="moveAgroGallery(this, -1)" style="position: absolute; top: 50%; left: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10094;</button>
+                        <button class="gallery-arrow next" onclick="moveAgroGallery(this, 1)" style="position: absolute; top: 50%; right: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10095;</button>
+                    </div>
+
+                    <div class="detalles-producto">
+                        <p>Agricultora: <span>Andrea Alcivar (7 ha)</span></p>
+                        <p>Frecuencia: <span>Ciclos de 12 a 15 días</span></p>
+                        <p>Estado del Lote: <span>Mazorcas maduras seleccionadas</span></p>
+                        <p>Disponibilidad: <span>900 quintales (En proceso)</span></p>
+                    </div>
+                </div>
+                <a href="https://wa.me/593979660135" target="_blank" class="enlace-clean">
+                    <button class="btn-premium">Contactar Vendedor</button>
+                </a>
+            </div>
+
+            <!-- 3. VIVERO / PLANTAS Y FLORES (John Jimenez) -->
+            <div class="card-producto">
+                <div>
+                    <div class="header-producto">
+                        <h3>🏡 Vivero / Plantas y Flores</h3>
+                        <span class="badge-ubicacion">Cotopaxi</span>
+                    </div>
+
+                    <!-- GALERÍA DEL VIVERO INTEGRADA -->
+                    <div class="product-gallery" style="position: relative; width: 100%; height: 150px; background: #f6f8fa; border: 1px solid #ddd; margin: 10px 0; overflow: hidden; border-radius: 4px;">
+                        <img src="vivero 1.jpeg" alt="Vivero Muestra 1" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                        <img src="vivero 2.jpeg" alt="Vivero Muestra 2" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        <img src="vivero 3.jpeg" alt="Vivero Muestra 3" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        
+                        <button class="gallery-arrow prev" onclick="moveAgroGallery(this, -1)" style="position: absolute; top: 50%; left: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10094;</button>
+                        <button class="gallery-arrow next" onclick="moveAgroGallery(this, 1)" style="position: absolute; top: 50%; right: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10095;</button>
+                    </div>
+
+                    <div class="detalles-producto">
+                        <p>Propietario: <span>John Jimenez (Vivero Mediano)</span></p>
+                        <p>Frecuencia: <span>Despacho y Distribución Regular</span></p>
+                        <p>Estado del Lote: <span>Variedad en maceta, ornamentales y flores</span></p>
+                        <p>Disponibilidad: <span>Stock completo listo para entrega</span></p>
+                    </div>
+                </div>
+                <a href="https://wa.me/593991179843" target="_blank" class="enlace-clean">
+                    <button class="btn-premium">Contactar Vendedor</button>
+                </a>
+            </div>
+
+            <!-- 4. VERDE / PLÁTANO (David Mora) -->
+            <div class="card-producto">
+                <div>
+                    <div class="header-producto">
+                        <h3>🍌 Plátano Verde</h3>
+                        <span class="badge-ubicacion">Manabí</span>
+                    </div>
+
+                    <!-- GALERÍA DE VERDE INTEGRADA -->
+                    <div class="product-gallery" style="position: relative; width: 100%; height: 150px; background: #f6f8fa; border: 1px solid #ddd; margin: 10px 0; overflow: hidden; border-radius: 4px;">
+                        <img src="verde1.jpeg" alt="Verde Lote 1" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                        <img src="verde2.jpeg" alt="Verde Lote 2" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        <img src="verde3.jpeg" alt="Verde Lote 3" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        <img src="verde4.jpeg" alt="Verde Lote 4" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        
+                        <button class="gallery-arrow prev" onclick="moveAgroGallery(this, -1)" style="position: absolute; top: 50%; left: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10094;</button>
+                        <button class="gallery-arrow next" onclick="moveAgroGallery(this, 1)" style="position: absolute; top: 50%; right: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10095;</button>
+                    </div>
+
+                    <div class="detalles-producto">
+                        <p>Agricultor: <span>David Mora (2 ha)</span></p>
+                        <p>Frecuencia: <span>Por Oleadas ("Vuelos")</span></p>
+                        <p>Estado del Lote: <span>Pico de cosecha activa de temporada</span></p>
+                        <p>Disponibilidad: <span>60 cajas esta semana</span></p>
+                    </div>
+                </div>
+                <a href="https://wa.me/593939335460" target="_blank" class="enlace-clean">
+                    <button class="btn-premium">Contactar Vendedor</button>
+                </a>
+            </div>
+
+            <!-- 5. PALMA AFRICANA (Anthony Duarte) -->
+           <div class="card-producto">
+                <div>
+                    <div class="header-producto">
+                        <h3>🌴 Palma Africana</h3>
+                        <span class="badge-ubicacion">Santa Elena</span>
+                    </div>
+
+                    <div class="product-gallery" style="position: relative; width: 100%; height: 150px; background: #f6f8fa; border: 1px solid #ddd; margin: 10px 0; overflow: hidden; border-radius: 4px;">
+                        <img src="palma-cenital.jpg.png" alt="Palma Vista Cenital" class="gallery-img active" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                        <img src="palma-fruto.jpg.png" alt="Palma Racimos Fruta" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        <img src="palma-plantacion.jpg.png" alt="Palma Plantación Tronco" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        
+                        <button class="gallery-arrow prev" onclick="moveAgroGallery(this, -1)" style="position: absolute; top: 50%; left: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10094;</button>
+                        <button class="gallery-arrow next" onclick="moveAgroGallery(this, 1)" style="position: absolute; top: 50%; right: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10095;</button>
+                    </div>
+                    <div class="detalles-producto">
+                        <p>Agricultor: <span>Anthony Duarte (4 ha)</span></p>
+                        <p>Frecuencia: <span>Ciclos de 7 a 14 días</span></p>
+                        <p>Estado del Lote: <span>Racimos de fruta fresca listos</span></p>
+                        <p>Disponibilidad: <span>450 toneladas estimadas</span></p>
+                    </div>
+                </div>
+                <a href="https://wa.me/593988325999" target="_blank" class="enlace-clean">
+                    <button class="btn-premium">Contactar Vendedor</button>
+                </a>
+            </div>
+
+            <!-- 6. FRUTAS DE CICLO CORTO / PAPAYA (Luis Nachipucha) -->
+            <div class="card-producto">
+                <div>
+                    <div class="header-producto">
+                        <h3>🍈 Papaya</h3>
+                        <span class="badge-ubicacion">Chimborazo</span>
+                    </div>
+
+                    <!-- CONTENEDOR DE LA GALERÍA (Adaptado a tus 2 imágenes exactas) -->
+                    <div class="product-gallery" style="position: relative; width: 100%; height: 150px; background: #f6f8fa; border: 1px solid #ddd; margin: 10px 0; overflow: hidden; border-radius: 4px;">
+                        <!-- Respetando mayúsculas y espacios exactos según tu VS Code -->
+                        <img src="Papaya.png" alt="Papaya Lote 1" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                        <img src="Papaya 3.png" alt="Papaya Lote 2" class="gallery-img" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                        
+                        <!-- Flechas de navegación (Llaman al mismo script interactivo) -->
+                        <button class="gallery-arrow prev" onclick="moveAgroGallery(this, -1)" style="position: absolute; top: 50%; left: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10094;</button>
+                        <button class="gallery-arrow next" onclick="moveAgroGallery(this, 1)" style="position: absolute; top: 50%; right: 5px; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 5px 8px; cursor: pointer; border-radius: 3px; z-index: 10;">&#10095;</button>
+                    </div>
+
+                    <div class="detalles-producto">
+                        <p>Agricultor: <span>Luis Nachipucha (5 ha)</span></p>
+                        <p>Frecuencia: <span>Ciclo Corto (1 o 2 veces por semana)</span></p>
+                        <p>Estado del Lote: <span>Recolección continua post-noveno mes</span></p>
+                        <p>Disponibilidad: <span>1,200 unidades semanales</span></p>
+                    </div>
+                </div>
+                <a href="https://wa.me/593989009164" target="_blank" class="enlace-clean">
+                    <button class="btn-premium">Contactar Vendedor</button>
+                </a>
+            </div>
+
+        </div>
+    </main>
+    <!-- MODAL PARA AMPLIAR IMÁGENES -->
+    <div id="agroModal" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.9); align-items: center; justify-content: center; cursor: pointer;" onclick="cerrarAgroModal()">
+        <span style="position: absolute; top: 20px; right: 30px; color: #fff; font-size: 40px; font-weight: bold; cursor: pointer;">&times;</span>
+        <img id="imgModalAmpliada" style="max-width: 90%; max-height: 90%; object-fit: contain; border-radius: 4px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

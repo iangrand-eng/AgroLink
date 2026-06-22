@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroLink | Mercado Agrícola Directo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ticker de Noticias -->
+    <div class="ticker-noticias">
+        <div class="ticker-wrap">
+            <div class="ticker-item"><span>[BANANO]</span> Ecuador registra exportación promedio de 8M de cajas semanales</div>
+            <div class="ticker-item"><span>[CACAO]</span> Alta demanda en cotización de Cacao Fino de Aroma en Los Ríos</div>
+            <div class="ticker-item"><span>[PITAHAYA]</span> Productores de Palora reportan inicio de fase de floración masiva</div>
+            <div class="ticker-item"><span>[FLORES]</span> Fincas de la Sierra optimizan cadenas de empaque para distribución regular</div>
+            <div class="ticker-item"><span>[PALMA]</span> Ciclos de recolección activos de 7 a 14 días en Santo Domingo y Esmeraldas</div>
+        </div>
+    </div>
+
+    <!-- Navbar con accesos restringidos -->
+    <nav class="navbar">
+        <img src="logo.png.png" alt="AgroLink Logo" class="nav-logo" onclick="window.location.href='index.html'">
+        <div class="nav-links">
+            <a href="login.html">Iniciar Sesión</a>
+            <a href="registro.html" style="font-weight:700; border-bottom: 2px solid #000;">Registrarse</a>
+        </div>
+    </nav>
+
+    <!-- Hero Estructurado en Grid de 2 Columnas -->
+    <main class="hero animar-entrada">
+        
+        <!-- Columna Izquierda: Información Financiera/Comercial -->
+        <div class="hero-info">
+            <img src="logo.png.png" alt="AgroLink" style="width: 140px; margin-bottom: 20px;">
+            <h1>Conectamos el campo<br>directamente con el mercado.</h1>
+            <p>Una plataforma web transparente, rápida y organizada que elimina intermediarios para maximizar la rentabilidad de agricultores independientes y compradores estratégicos.</p>
+            
+            <!-- Redirección obligatoria al Registro -->
+            <div style="max-width: 280px; margin-bottom: 20px;">
+                <button class="btn-premium" onclick="window.location.href='registro.html'">
+                    Crear Cuenta Operativa
+                </button>
+            </div>
+
+            <div class="hero-indicadores">
+                <div class="indicador-bloque">
+                    <h4>P2P CONNECT</h4>
+                    <p>Modelo de Trato Directo</p>
+                </div>
+                <div class="indicador-bloque">
+                    <h4>0% FEES</h4>
+                    <p>Sin comisiones ocultas</p>
+                </div>
+                <div class="indicador-bloque">
+                    <h4>6 COMMODITIES</h4>
+                    <p>Macro-cultivos monitoreados</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Columna Derecha: Imagen Estructural -->
+        <div class="hero-visual">
+            <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&q=80&w=800" 
+                 alt="Control de Cosecha AgroLink" 
+                 class="imagen-hero-producto">
+        </div>
+
+    </main>
+
+    <!-- NUEVA SECCIÓN: Misión, Visión e Información de Contacto Directo -->
+    <section class="seccion-corporativa animar-entrada" style="animation-delay: 0.1s;">
+        
+        <!-- Tarjeta 1: Misión -->
+        <div class="card-corporativa">
+            <h3>Nuestra Misión</h3>
+            <p>Empoderar a los productores agrícolas locales de Ecuador facilitando un canal tecnológico directo, transparente y estructurado con el sector empresarial, eliminando fricciones en la cadena de suministro para asegurar un intercambio comercial justo y eficiente.</p>
+        </div>
+
+        <!-- Tarjeta 2: Visión -->
+        <div class="card-corporativa">
+            <h3>Nuestra Visión</h3>
+            <p>Posicionarnos como la plataforma de infraestructura logística y comercial de referencia para el agro nacional, promoviendo la digitalización, la trazabilidad real de los lotes de cultivo y la optimización financiera del campo independiente para el año 2030.</p>
+        </div>
+
+        <!-- Tarjeta 3: Contacto Directo Operativo -->
+        <div class="card-corporativa">
+            <h3>Mesa de Soporte</h3>
+            <p>¿Tienes dudas sobre la trazabilidad de los lotes, validación de identidades de productores o requieres asistencia técnica en la plataforma? Contáctanos de inmediato:</p>
+            <div>
+                <div class="info-contacto-item">
+                    TELÉFONO: <a href="https://wa.me/593990485611" target="_blank">+593 99 048 5611</a>
+                </div>
+                <div class="info-contacto-item">
+                    EMAIL: <a href="mailto:contacto@agrolink.com">contacto@agrolink.com</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ANIMACIÓN GEOMÉTRICA MINIMALISTA (Indicador de carga/procesamiento de datos de la red) -->
+    <div class="contenedor-animacion-geo animar-entrada" style="animation-delay: 0.2s;">
+        <div class="bloque-geo"></div>
+        <div class="bloque-geo"></div>
+        <div class="bloque-geo"></div>
+    </div>
+
+</body>
+</html>
